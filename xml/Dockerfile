@@ -26,7 +26,7 @@ RUN apk upgrade --no-cache \
     grep=3.12-r0 \
     html-xml-utils=8.7-r0 \
     jq=1.8.2-r0 \
-    libxml2-utils=2.13.9-r2 \
+    libxml2-utils=2.13.9-r5 \
     libxslt=1.1.43-r4 \
     maven=3.9.16-r0 \
     npm=11.12.1-r0 \
