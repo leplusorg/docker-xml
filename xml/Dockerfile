@@ -26,14 +26,14 @@ RUN apk upgrade --no-cache \
     grep=3.12-r0 \
     html-xml-utils=8.7-r0 \
     jq=1.8.2-r0 \
-    libxml2-utils=2.13.9-r2 \
+    libxml2-utils=2.13.9-r5 \
     libxslt=1.1.43-r4 \
     maven=3.9.16-r0 \
     npm=11.12.1-r0 \
-    openjdk21-jre-headless=21.0.13.0.3_p1-r0 \
+    openjdk21-jre-headless=21.0.13.1_p2-r0 \
     pandoc-cli=3.10-r0 \
     pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r0 \
+    py3-pip=26.1.2-r1 \
     python3=3.14.10-r2 \
     xmlindent=0.2.17-r3 \
     xmlsec=1.3.11-r0 \
