@@ -18,7 +18,7 @@ RUN apk upgrade --no-cache \
     aspell-fr=0.50.3-r0 \
     aspell-ru=0.99_p7-r2 \
     aspell-uk=1.4.0-r3 \
-    coreutils=9.11-r0 \
+    coreutils=9.11-r3 \
     curl=8.23.0-r0 \
     dasel=2.8.1-r17 \
     gawk=5.3.2-r2 \
