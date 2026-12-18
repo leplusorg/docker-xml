@@ -32,7 +32,7 @@ RUN apk upgrade --no-cache \
     npm=12.2.3-r0 \
     openjdk21-jre-headless=21.0.13.1_p2-r0 \
     pandoc-cli=3.14-r0 \
-    pipx=1.14.0-r0 \
+    pipx=1.18.16-r0 \
     py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     xmlindent=0.2.17-r3 \
