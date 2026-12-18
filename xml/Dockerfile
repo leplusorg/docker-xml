@@ -29,7 +29,7 @@ RUN apk upgrade --no-cache \
     libxml2-utils=2.13.9-r5 \
     libxslt=1.1.43-r4 \
     maven=3.9.16-r0 \
-    npm=11.12.1-r0 \
+    npm=12.2.3-r0 \
     openjdk21-jre-headless=21.0.13.1_p2-r0 \
     pandoc-cli=3.14-r0 \
     pipx=1.14.0-r0 \
