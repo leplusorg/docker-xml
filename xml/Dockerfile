@@ -24,7 +24,7 @@ RUN apk upgrade --no-cache \
     gawk=5.3.2-r2 \
     git=2.54.1-r0 \
     grep=3.12-r0 \
-    html-xml-utils=8.7-r0 \
+    html-xml-utils=8.8-r0 \
     jq=1.8.2-r0 \
     libxml2-utils=2.13.9-r5 \
     libxslt=1.1.43-r4 \
