@@ -18,7 +18,7 @@ services:
         awk --version # gawk
         base64 --version # coreutils
         curl --version # curl
-        dasel --version # dasel
+        dasel version # dasel
         git --version # git
         grep --version # grep
         java --version # openjdk21-jre-headless
