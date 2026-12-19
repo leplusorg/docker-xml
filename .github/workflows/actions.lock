@@ -5,6 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/action-test.yml':
         - 'actions/checkout@v7.0.1'
+        - 'leplusorg/docker-xml@v3.25.0'
     '.github/workflows/apk-check-versions.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/automerge.yml': []
@@ -135,6 +136,11 @@ dependencies:
         commit: 'sha1-ff9fa36866d8f207cdb5d03738dd9a90b0908be1'
         owner_id: 97690834
         repo_id: 571065556
+    'leplusorg/docker-xml@v3.25.0':
+        ref: 'v3.25.0'
+        commit: 'sha1-28734510b402af8ac2c95a5af7ae40258e364af2'
+        owner_id: 97690834
+        repo_id: 225691707
     'microsoft/devskim-action@v1.0.16':
         ref: 'v1.0.16'
         commit: 'sha1-4b5047945a44163b94642a1cecc0d93a3f428cc6'
