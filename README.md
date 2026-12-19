@@ -1,6 +1,8 @@
 # XML
 
-Multi-platform Docker container with utilities to process XML data (`xmllint`, `xsltproc`, `xmlindent`, `xmlto`...).
+Multi-platform Docker image and GitHub Action with utilities to query, validate and transform XML data with XPath, XSLT and XSD (`xmllint`, `xsltproc`, `saxon`, `xmlindent`, `xmlto`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/xml).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](xml/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-xml/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-xml/actions?query=workflow:"Docker"+branch:main)
