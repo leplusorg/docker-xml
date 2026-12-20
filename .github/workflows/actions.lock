@@ -60,6 +60,8 @@ workflows:
     '.github/workflows/super-linter.yml':
         - 'actions/checkout@v7.0.1'
         - 'super-linter/super-linter@v9.0.0'
+    '.github/workflows/version-bump.yml':
+        - 'actions/checkout@v7.0.1'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
