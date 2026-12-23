@@ -6,4 +6,4 @@ tcx2gpx==0.1.6
 # this file, scans the version actually installed instead of an old vulnerable
 # one (4.9.0). Lines marked "constraint" are only used as pip constraints by the
 # Dockerfile. Remove once osv-scanner resolves it correctly.
-tqdm==4.70.1 # constraint
+tqdm==4.70.2 # constraint
